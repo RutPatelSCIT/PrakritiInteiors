@@ -163,7 +163,7 @@ function App() {
                 <span>Serene Bedroom</span>
               </div>
             </div>
-            <div className="gallery-item">
+            <div className="gallery-item gallery-large">
               <img src="/assets/kitchen.png" alt="Modern Kitchen" />
               <div className="overlay">
                 <span>Modern Kitchen</span>
